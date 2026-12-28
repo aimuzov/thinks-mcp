@@ -71,7 +71,7 @@
 		"@astrojs/check": "0.9.12",
 		"@astrojs/svelte": "9.1.7",
 		"@lucide/svelte": "1.81.0",
-		"@modelcontextprotocol/sdk": "1.32.2",
+		"@modelcontextprotocol/sdk": "1.32.3",
 		"@types/node": "26.6.5",
 		"astro": "7.5.3",
 		"oxlint": "1.95.0",
